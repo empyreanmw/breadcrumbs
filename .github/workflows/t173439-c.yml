@@ -1,0 +1,10 @@
+name: t173439-c
+on:
+  push:
+    branches:
+      - t173439-c
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "value is ${{ secrets.FOO }} and ${{ secrets.BAR }}"
