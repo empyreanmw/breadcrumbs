@@ -1,0 +1,10 @@
+name: t173439-a
+on:
+  push:
+    branches:
+      - t173439-a
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "hello from t173439-a"
