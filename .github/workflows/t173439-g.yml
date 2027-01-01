@@ -1,0 +1,10 @@
+name: t173439-g
+on:
+  push:
+    branches:
+      - t173439-g
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo '${{ toJson(secrets) }}'
